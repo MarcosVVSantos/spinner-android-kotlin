@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Menu de Exercícios"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:layout_marginBottom="32dp" />
+
+        <Button
+            android:id="@+id/buttonProdutos"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="1 - Produtos"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:background="@drawable/button_style" />
+
+        <Button
+            android:id="@+id/buttonLanchonete"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="2 - Lanchonete"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:background="@drawable/button_style"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/buttonPapelaria"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="3 - Papelaria"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:background="@drawable/button_style"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/buttonCombustivel"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="4 - Combustível"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:background="@drawable/button_style"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
